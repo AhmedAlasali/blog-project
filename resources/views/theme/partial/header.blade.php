@@ -14,4 +14,6 @@
   <link rel="stylesheet" href="{{asset('assets')}}/vendors/owl-carousel/owl.carousel.min.css">
 
   <link rel="stylesheet" href="{{asset('assets')}}/css/style.css">
+<script src="https://cdn.ckeditor.com/4.22.1/standard/ckeditor.js"></script>
+
 </head>

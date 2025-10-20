@@ -47,7 +47,7 @@
                 </div>
 
                    <div class="form-group">
-                  <textarea rows="8" cols="120"  name="description" placeholder=" Write description">
+                  <textarea rows="8" cols="120" id="editor"  name="description" placeholder=" Write description">
                         {{ old('description') }}   
                   </textarea>
 
